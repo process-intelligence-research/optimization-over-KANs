@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this formulation, please cite the paper below."
+title: "Deterministic Global Optimization over trained Kolmogorov Arnold Networks"
+type: software
+authors:
+  - family-names: Karia
+    given-names: Tanuj
+  - family-names: Lastrucci
+    given-names: Giacomo
+  - family-names: Schweidtmann
+    given-names: Artur M.
+license: MIT
+repository-code: "https://github.com/process-intelligence-research/optimization-over-KANs"
+keywords:
+  - Kolmogorov-Arnold networks
+  - deterministic global optimization
+  - MINLP
+  - Pyomo
+preferred-citation:
+  type: article
+  title: "Deterministic Global Optimization over trained Kolmogorov Arnold Networks"
+  authors:
+    - family-names: Karia
+      given-names: Tanuj
+    - family-names: Lastrucci
+      given-names: Giacomo
+    - family-names: Schweidtmann
+      given-names: Artur M.
+  journal: "arXiv preprint arXiv:2503.02807"
+  year: 2025
+  doi: 10.48550/arXiv.2503.02807
+  url: "https://arxiv.org/abs/2503.02807"
